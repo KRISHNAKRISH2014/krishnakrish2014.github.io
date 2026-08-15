@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T. Vamshi Krishna — Data Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="brand"><span class="dot"></span> T. Vamshi Krishna</a>
+    <div class="navlinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="current-build.html">Current Build</a>
+      <a href="capabilities.html">Capabilities</a>
+      <a href="stack.html">Stack</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="btn btn-ghost" style="padding:9px 18px;font-size:13px;">Let's talk</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="glow-field"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+  <div class="speed-lines"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Data Engineer · Hyderabad, India</div>
+        <h1>I move raw data through <span class="accent">Bronze, Silver, and Gold</span> — and pick up new pipelines fast.</h1>
+        <p class="sub">19+ months building production Lakehouse pipelines on Databricks, Spark, and Airflow. Currently embedded in a banking data platform — always ready for the next domain, stack, or problem.</p>
+        <div class="cta-row">
+          <a href="current-build.html" class="btn btn-primary">See current build →</a>
+          <a href="contact.html" class="btn btn-ghost">Get my resume</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gradCore" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FFDD8C"/>
+              <stop offset="55%" stop-color="#E3B84E"/>
+              <stop offset="100%" stop-color="#B4A9FF"/>
+            </linearGradient>
+            <linearGradient id="gradRing" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#8B7CF6" stop-opacity="0.7"/>
+              <stop offset="100%" stop-color="#4FD6E0" stop-opacity="0.15"/>
+            </linearGradient>
+            <radialGradient id="gradGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFDD8C" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#FFDD8C" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="10"/>
+            </filter>
+          </defs>
+
+          <circle cx="250" cy="250" r="130" fill="url(#gradGlow)" filter="url(#softBlur)"/>
+
+          <!-- speed-line burst -->
+          <g class="art-burst" stroke="url(#gradRing)" stroke-width="2" stroke-linecap="round">
+            <line x1="250" y1="250" x2="250" y2="60"/>
+            <line x1="250" y1="250" x2="410" y2="120"/>
+            <line x1="250" y1="250" x2="440" y2="250"/>
+            <line x1="250" y1="250" x2="410" y2="380"/>
+            <line x1="250" y1="250" x2="250" y2="440"/>
+            <line x1="250" y1="250" x2="90" y2="380"/>
+            <line x1="250" y1="250" x2="60" y2="250"/>
+            <line x1="250" y1="250" x2="90" y2="120"/>
+          </g>
+
+          <!-- orbit rings -->
+          <circle class="art-ring" cx="250" cy="250" r="165" fill="none" stroke="#8B7CF6" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="2 10"/>
+          <circle class="art-ring-2" cx="250" cy="250" r="195" fill="none" stroke="#4FD6E0" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1 14"/>
+
+          <!-- connector paths from core to nodes -->
+          <path d="M250,250 L165,140" stroke="#C98A5B" stroke-width="1.5" fill="none" opacity="0.55"/>
+          <path d="M250,250 L365,175" stroke="#CBD2DC" stroke-width="1.5" fill="none" opacity="0.55"/>
+          <path d="M250,250 L280,385" stroke="#E3B84E" stroke-width="1.5" fill="none" opacity="0.55"/>
+
+          <!-- core hexagon -->
+          <g class="art-core">
+            <polygon points="250,185 305,217 305,283 250,315 195,283 195,217" fill="url(#gradCore)" opacity="0.92"/>
+            <polygon points="250,185 305,217 305,283 250,315 195,283 195,217" fill="none" stroke="#FFDD8C" stroke-width="1.5" opacity="0.6"/>
+          </g>
+
+          <!-- tier nodes -->
+          <g class="art-node" style="animation-delay:0s">
+            <rect x="148" y="120" width="34" height="34" rx="7" transform="rotate(45 165 137)" fill="#11151D" stroke="#C98A5B" stroke-width="2"/>
+            <text x="165" y="107" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#F0AE7E" letter-spacing="0.5">BRONZE</text>
+          </g>
+          <g class="art-node" style="animation-delay:.6s">
+            <rect x="348" y="158" width="34" height="34" rx="7" transform="rotate(45 365 175)" fill="#11151D" stroke="#CBD2DC" stroke-width="2"/>
+            <text x="365" y="145" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#F2F5F9" letter-spacing="0.5">SILVER</text>
+          </g>
+          <g class="art-node" style="animation-delay:1.2s">
+            <rect x="263" y="368" width="34" height="34" rx="7" transform="rotate(45 280 385)" fill="#11151D" stroke="#E3B84E" stroke-width="2"/>
+            <text x="280" y="422" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#FFDD8C" letter-spacing="0.5">GOLD</text>
+          </g>
+
+          <!-- twinkling sparks -->
+          <circle class="art-spark" cx="120" cy="230" r="2.5" fill="#8FEAF0" style="animation-delay:.2s"/>
+          <circle class="art-spark" cx="390" cy="300" r="2" fill="#FFDD8C" style="animation-delay:1s"/>
+          <circle class="art-spark" cx="330" cy="110" r="2" fill="#B4A9FF" style="animation-delay:.7s"/>
+          <circle class="art-spark" cx="175" cy="400" r="2.5" fill="#F0AE7E" style="animation-delay:1.5s"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="pipeline" id="pipeline">
+      <div class="pipe-node raw" data-tier="0">
+        <div class="tier">Ingest</div>
+        <div class="label">Raw Sources</div>
+        <div class="desc">APIs, CDC feeds, flat files, event streams</div>
+      </div>
+      <div class="pipe-node bronze" data-tier="1">
+        <div class="tier">Bronze</div>
+        <div class="label">Landed & Versioned</div>
+        <div class="desc">PySpark ingestion into Delta Lake, schema captured as-is</div>
+      </div>
+      <div class="pipe-node silver" data-tier="2">
+        <div class="tier">Silver</div>
+        <div class="label">Cleaned & Conformed</div>
+        <div class="desc">Validated, deduped, business rules applied</div>
+      </div>
+      <div class="pipe-node gold" data-tier="3">
+        <div class="tier">Gold</div>
+        <div class="label">Decision-Ready</div>
+        <div class="desc">Curated marts feeding dashboards & stakeholders</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="foundation">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag tag-bronze">Bronze — Foundation</span>
+      <div>
+        <h2>The base layer: where the experience is landed.</h2>
+        <div class="sub-line">Everything downstream is built on this.</div>
+      </div>
+    </div>
+    <div class="foundation-grid">
+      <div>
+        <p>I'm a Data Engineer at Infosys with 19+ months of production experience building and operating Lakehouse pipelines. My day-to-day lives in the Medallion Architecture — PySpark and Delta Lake for transformation, Airflow and GCP Cloud Composer for orchestration, and AWS/GCP for infrastructure.</p>
+        <p>What I bring beyond the stack: I've kept pipelines reliable at scale — high SLA adherence, high data accuracy, and dozens of workflows monitored daily — while consistently cutting the time it takes to resolve incidents and report status to stakeholders. I've also authored 15+ reusable PySpark components adopted across 3+ teams and built self-service Power BI reporting used by stakeholders.</p>
+        <div class="stat-row">
+          <div class="stat"><div class="num">99.5%+</div><div class="lbl">SLA adherence</div></div>
+          <div class="stat"><div class="num">99.5%+</div><div class="lbl">Data accuracy</div></div>
+          <div class="stat"><div class="num">5+ TB</div><div class="lbl">Data processed</div></div>
+          <div class="stat"><div class="num">50+</div><div class="lbl">Workflows monitored daily</div></div>
+          <div class="stat"><div class="num">~35%</div><div class="lbl">Data-access latency reduced</div></div>
+          <div class="stat"><div class="num">15+</div><div class="lbl">Monthly incidents resolved</div></div>
+        </div>
+      </div>
+      <div class="cert-list">
+        <div class="cert">
+          <div class="badge">DB</div>
+          <div><div class="name">Databricks Certified Data Engineer Associate</div><div class="when">Earned Feb 2026</div></div>
+        </div>
+        <div class="cert">
+          <div class="badge">AWS</div>
+          <div><div class="name">AWS Certified Cloud Practitioner</div><div class="when">Earned Jul 2026</div></div>
+        </div>
+        <div class="cert" style="border-style:dashed;opacity:0.7;">
+          <div class="badge" style="background:rgba(255,255,255,0.06);color:var(--text-dim);">+</div>
+          <div><div class="name" style="color:var(--text-dim);">Actively certifying further</div><div class="when">Next up: advanced Spark / cloud specialty</div></div>
+        </div>
+        <div class="cert">
+          <div class="badge">EDU</div>
+          <div><div class="name">BSc Computer Science — Osmania University</div><div class="when">GPA 7.9/10 · 2019 – 2022</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cta">
+      <h3>Want the full picture?</h3>
+      <a href="contact.html" class="btn btn-primary">Get in touch →</a>
+    </div>
+    <div class="foot-bottom">
+      <span>T. Vamshi Krishna — Data Engineer</span>
+      <span>Hyderabad, India</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

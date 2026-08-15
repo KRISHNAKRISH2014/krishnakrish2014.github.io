@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Current Build — T. Vamshi Krishna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="brand"><span class="dot"></span> T. Vamshi Krishna</a>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="current-build.html" class="active">Current Build</a>
+      <a href="capabilities.html">Capabilities</a>
+      <a href="stack.html">Stack</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="btn btn-ghost" style="padding:9px 18px;font-size:13px;">Let's talk</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="glow-field"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+  <div class="speed-lines"></div>
+  <div class="wrap">
+    <div class="eyebrow">Silver — Current Build</div>
+    <h1>What I'm building right now</h1>
+    <p class="sub">Cleaned, conformed, and shipped under real constraints.</p>
+  </div>
+</header>
+
+<main class="page-body">
+  <div class="wrap">
+    <section>
+      <div class="current-card">
+        <div class="current-top">
+          <h3>Banking data platform — Lakehouse pipelines</h3>
+          <div class="status-pill"><span class="blip"></span>In production</div>
+        </div>
+        <p class="current-desc">Developed, tested, and maintain 10+ end-to-end ETL/ELT pipelines on the Databricks Lakehouse for a banking client, moving structured and semi-structured data (JSON, Parquet, Avro) through the full Bronze → Silver → Gold path with schema evolution and partitioning built in.</p>
+        <div class="chip-row">
+          <span class="chip">PySpark</span>
+          <span class="chip">Delta Lake</span>
+          <span class="chip">Medallion Architecture</span>
+          <span class="chip">Airflow / Cloud Composer</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Kafka</span>
+          <span class="chip">Apache Iceberg</span>
+          <span class="chip">Hive</span>
+          <span class="chip">AWS</span>
+          <span class="chip">GCP</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">Git / CI-CD</span>
+        </div>
+        <div class="metric-grid">
+          <div class="metric"><div class="num">10+</div><div class="lbl">Production pipelines owned</div></div>
+          <div class="metric"><div class="num">~35%</div><div class="lbl">Data-access latency cut</div></div>
+          <div class="metric"><div class="num">99.5%</div><div class="lbl">SLA held on scheduled jobs</div></div>
+          <div class="metric"><div class="num">50+</div><div class="lbl">Workflows kept healthy daily</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <span class="tag tag-silver">Key Project</span>
+        <div>
+          <h2>Automated Job Monitoring & Incident Management</h2>
+          <div class="sub-line">The system I built to keep 50+ workflows honest, every day.</div>
+        </div>
+      </div>
+      <div class="current-card">
+        <p class="current-desc">Monitor 50+ scheduled batch workflows daily across every Medallion layer, with completeness validation and data-quality checks holding 99.5%+ accuracy on all production outputs. Recurring failures and bottlenecks get traced through systematic log analysis and runbook documentation — most repeat incidents came back to malformed upstream payloads and job timeout thresholds, which automated schema-validation and alerting now catches before it becomes a fire drill.</p>
+        <div class="chip-row">
+          <span class="chip">Root-cause analysis</span>
+          <span class="chip">Schema-drift detection</span>
+          <span class="chip">Automated alerting</span>
+          <span class="chip">Runbook documentation</span>
+        </div>
+        <div class="metric-grid">
+          <div class="metric"><div class="num">40%</div><div class="lbl">Faster incident resolution</div></div>
+          <div class="metric"><div class="num">15+</div><div class="lbl">Monthly incidents resolved</div></div>
+          <div class="metric"><div class="num">3+</div><div class="lbl">Power BI dashboards shipped</div></div>
+          <div class="metric"><div class="num">30%</div><div class="lbl">Less time on stakeholder reporting</div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-cta">
+      <h3>Curious how this transfers to your domain?</h3>
+      <a href="contact.html" class="btn btn-primary">Get in touch →</a>
+    </div>
+    <div class="foot-bottom">
+      <span>T. Vamshi Krishna — Data Engineer</span>
+      <span>Hyderabad, India</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
